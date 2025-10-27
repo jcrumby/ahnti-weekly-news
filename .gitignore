@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+ahnti_articles_raw.json
+ahnti_articles_summarized.json
+ahnti_articles_scored.json
